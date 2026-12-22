@@ -1,0 +1,217 @@
+{
+  "experiment": "Experiment 5 \u2014 Practical Random Utilities",
+  "generated_utc": "2026-12-15T10:05:56.070407+00:00",
+  "reproducibility_command": "python -m experiments.run_experiments --seed 20261215",
+  "configuration": {
+    "dice_range": [
+      1,
+      6
+    ],
+    "dice_count": 200,
+    "signed_range": [
+      -50,
+      50
+    ],
+    "signed_count": 100,
+    "equal_range": [
+      42,
+      42
+    ],
+    "hex_token_lengths": [
+      8,
+      16,
+      32
+    ],
+    "tokens_per_length": 3
+  },
+  "dependency_versions": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "plotly": "7.2.0",
+    "streamlit": "1.68.0"
+  },
+  "backend": "src.random_utils.RandomBitstreamConsumer",
+  "shots": 8192,
+  "timestamp_utc": "2026-12-15T10:05:56.070427+00:00",
+  "random_source": "von_neumann_post_processed_simulated_quantum",
+  "is_simulated": true,
+  "consumer_status": {
+    "total_bits": 16216,
+    "bits_consumed": 2348,
+    "remaining_bits": 13868,
+    "total_rejected_candidates": 96,
+    "total_rejected_bits": 376,
+    "source_kind": "simulator",
+    "is_simulated": true,
+    "was_debiased": true,
+    "source_label": "Simulated Noisy QRNG -> Von Neumann Extracted"
+  },
+  "bounded_integer_summary": {
+    "dice_1_to_6": {
+      "count": 200,
+      "min_observed": 1,
+      "max_observed": 6,
+      "mean_observed": 3.7,
+      "total_rejected_candidates": 74,
+      "sample_first_10": [
+        4,
+        5,
+        5,
+        3,
+        2,
+        5,
+        1,
+        2,
+        4,
+        4
+      ]
+    },
+    "signed_neg50_to_pos50": {
+      "count": 100,
+      "min_observed": -50,
+      "max_observed": 49,
+      "mean_observed": -6.15,
+      "total_rejected_candidates": 22,
+      "sample_first_10": [
+        -6,
+        24,
+        -9,
+        20,
+        -31,
+        0,
+        -20,
+        -16,
+        -30,
+        35
+      ]
+    },
+    "equal_42_to_42": {
+      "value": 42,
+      "minimum": 42,
+      "maximum": 42,
+      "bits_per_attempt": 0,
+      "attempts": 1,
+      "rejected_candidates": 0,
+      "bits_consumed": 0,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true
+    }
+  },
+  "hex_tokens": [
+    {
+      "token": "9823f37c",
+      "token_length": 8,
+      "bits_consumed": 32,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "fc57b57f",
+      "token_length": 8,
+      "bits_consumed": 32,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "c9d0d7be",
+      "token_length": 8,
+      "bits_consumed": 32,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "59d91d275c03582b",
+      "token_length": 16,
+      "bits_consumed": 64,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "7b7bd44f8689afdf",
+      "token_length": 16,
+      "bits_consumed": 64,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "72dcacbd8d21d67d",
+      "token_length": 16,
+      "bits_consumed": 64,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "9b2689396b9eff542e484d7f169f52a1",
+      "token_length": 32,
+      "bits_consumed": 128,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "0b4f4e2c1b85e2ddc64d3a6da6b16922",
+      "token_length": 32,
+      "bits_consumed": 128,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    },
+    {
+      "token": "7285d8322ddb39c6a20ed159aad15375",
+      "token_length": 32,
+      "bits_consumed": 128,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "is_physically_quantum_secure": false,
+      "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+      "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+    }
+  ],
+  "insufficient_bits_test": {
+    "raised": true,
+    "error_type": "InsufficientBitsError",
+    "message": "Insufficient bitstream entropy for 3483-char hexadecimal token: required 13932 bit(s), but only 13868 bit(s) remain out of 16216 total (no classical fallback performed).",
+    "bits_required": 13932,
+    "bits_remaining": 13868,
+    "no_silent_fallback": true
+  },
+  "interpretation": "Consumed 2348 of 16216 debiased bits across 301 rejection-sampled integers (96 rejected out-of-range candidates, 376 discarded bits) and 9 hex tokens; oversized 3483-char token request cleanly raised InsufficientBitsError with zero classical fallback."
+}

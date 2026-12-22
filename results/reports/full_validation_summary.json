@@ -1,0 +1,59 @@
+{
+  "suite": "Quantum-QRNG Complete Experimental Validation",
+  "generated_utc": "2026-12-15T10:05:56.565046+00:00",
+  "reproducibility_command": "python -m experiments.run_experiments --seed 20261215",
+  "seed": 20261215,
+  "shot_counts": [
+    2048,
+    8192
+  ],
+  "dependency_versions": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "plotly": "7.2.0",
+    "streamlit": "1.68.0"
+  },
+  "reports": [
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\reports\\exp1_ideal_quantum_audit.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\reports\\exp2_classical_vs_ideal_audit.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\reports\\exp3_noisy_simulator_audit.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\reports\\exp4_post_processing_audit.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\reports\\exp5_utilities_validation.json"
+  ],
+  "raw_files": [
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp1_ideal_1q_2048shots.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp1_ideal_1q_2048shots_shots.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp1_ideal_8q_2048shots.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp1_ideal_8q_2048shots_shots.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp1_ideal_8q_8192shots.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp1_ideal_8q_8192shots_shots.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp2_classical_mt19937_low_16384bits.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp2_classical_mt19937_low_16384bits_bytes.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp2_classical_mt19937_high_65536bits.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp2_classical_mt19937_high_65536bits_bytes.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp3_noisy_8q_8192shots_p01_10pct.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp3_noisy_8q_8192shots_p01_10pct_shots.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp4_von_neumann_extracted.json",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp4_von_neumann_extracted_bytes.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp5_utility_integers.csv",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\raw\\exp5_utility_tokens.csv"
+  ],
+  "charts": [
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp1_circuit_1q.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp1_circuit_8q.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp1_ideal_shot_scaling.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\bit_distribution_comparison.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\statistical_tests_pvalues.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\entropy_and_runs_comparison.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp3_noisy_bias_impact.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp4_ideal_noisy_von_neumann_dist.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp4_ideal_noisy_von_neumann_audit.png",
+    "C:\\Users\\Lavkush Rathore\\ibm project\\Quantum-QRNG\\results\\charts\\exp5_utility_distributions.png"
+  ]
+}

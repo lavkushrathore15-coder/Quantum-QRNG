@@ -1,0 +1,166 @@
+{
+  "experiment": "Experiment 3 \u2014 Noisy Simulator (Asymmetric Readout Error)",
+  "generated_utc": "2026-12-15T10:05:54.361611+00:00",
+  "reproducibility_command": "python -m experiments.run_experiments --seed 20261215",
+  "configuration": {
+    "num_qubits": 8,
+    "shots": 8192,
+    "p_readout_0_given_1": 0.1,
+    "p_readout_1_given_0": 0.0,
+    "seed_simulator": 20261215,
+    "alpha": 0.05
+  },
+  "dependency_versions": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "plotly": "7.2.0",
+    "streamlit": "1.68.0"
+  },
+  "backend": "aer_simulator",
+  "shots": 8192,
+  "timestamp_utc": "2026-12-15T10:05:54.248961+00:00",
+  "random_source": "simulated_quantum_circuit_measurement",
+  "is_simulated": true,
+  "theoretical_expected_bias": {
+    "zeros_pct": 55.0,
+    "ones_pct": 45.0
+  },
+  "actual_observed_bias": {
+    "zeros_pct": 55.0689697265625,
+    "ones_pct": 44.9310302734375,
+    "zeros_shift_above_50_pct": 5.0689697265625
+  },
+  "audit": {
+    "source_label": "Noisy Simulator (P(0|1)=10%)",
+    "num_bits": 65536,
+    "significance_level": 0.05,
+    "bit_distribution": {
+      "num_bits": 65536,
+      "zeros_count": 36090,
+      "ones_count": 29446,
+      "zeros_percentage": 55.0689697265625,
+      "ones_percentage": 44.9310302734375,
+      "zeros_pct_diff_from_50": 5.0689697265625,
+      "ones_pct_diff_from_50": -5.0689697265625,
+      "abs_pct_deviation_from_50": 5.0689697265625
+    },
+    "shannon_entropy_per_bit": 0.9925733955433336,
+    "min_entropy_per_bit": 0.860688477215405,
+    "lag1_autocorrelation": -0.004079080283966278,
+    "chi_square_test": {
+      "name": "Pearson Chi-Square (0/1 Balance)",
+      "statistic": 673.564697265625,
+      "p_value": 1.676456908714458e-148,
+      "passed": false,
+      "alpha": 0.05,
+      "interpretation": "p-value (0.0000) <= 0.05: reject H0 of equal 0/1 frequencies; statistically significant bit-frequency imbalance detected.",
+      "details": {
+        "n_bits": 65536,
+        "zeros_count": 36090,
+        "ones_count": 29446,
+        "expected_each": 32768.0,
+        "degrees_of_freedom": 1
+      }
+    },
+    "wald_wolfowitz_runs_test": {
+      "name": "Wald-Wolfowitz Runs Test",
+      "statistic": 1.0402490696719366,
+      "p_value": 0.2982241993714745,
+      "passed": true,
+      "alpha": 0.05,
+      "interpretation": "p-value (0.2982) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+      "details": {
+        "n_bits": 65536,
+        "zeros_count": 36090,
+        "ones_count": 29446,
+        "observed_runs": 32564,
+        "expected_runs": 32432.217651367188,
+        "variance": 16048.698361680008,
+        "std_dev": 126.68345733236052,
+        "z_statistic": 1.0402490696719366
+      }
+    },
+    "tests": [
+      {
+        "name": "Pearson Chi-Square (0/1 Balance)",
+        "statistic": 673.564697265625,
+        "p_value": 1.676456908714458e-148,
+        "passed": false,
+        "alpha": 0.05,
+        "interpretation": "p-value (0.0000) <= 0.05: reject H0 of equal 0/1 frequencies; statistically significant bit-frequency imbalance detected.",
+        "details": {
+          "n_bits": 65536,
+          "zeros_count": 36090,
+          "ones_count": 29446,
+          "expected_each": 32768.0,
+          "degrees_of_freedom": 1
+        }
+      },
+      {
+        "name": "Wald-Wolfowitz Runs Test",
+        "statistic": 1.0402490696719366,
+        "p_value": 0.2982241993714745,
+        "passed": true,
+        "alpha": 0.05,
+        "interpretation": "p-value (0.2982) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+        "details": {
+          "n_bits": 65536,
+          "zeros_count": 36090,
+          "ones_count": 29446,
+          "observed_runs": 32564,
+          "expected_runs": 32432.217651367188,
+          "variance": 16048.698361680008,
+          "std_dev": 126.68345733236052,
+          "z_statistic": 1.0402490696719366
+        }
+      },
+      {
+        "name": "Autocorrelation (lag=1)",
+        "statistic": -0.004079080283966278,
+        "p_value": 0.2963759440233146,
+        "passed": true,
+        "alpha": 0.05,
+        "interpretation": "p-value (0.2964) > 0.05: insufficient evidence of lag-1 serial correlation.",
+        "details": {
+          "lag": 1,
+          "effective_pairs": 65535
+        }
+      },
+      {
+        "name": "NIST Block Frequency",
+        "statistic": 1175.9375,
+        "p_value": 3.585559709946046e-54,
+        "passed": false,
+        "alpha": 0.05,
+        "interpretation": "p-value (0.0000) <= 0.05: local block frequency imbalance detected.",
+        "details": {
+          "block_size": 128,
+          "num_blocks": 512
+        }
+      },
+      {
+        "name": "Symbol Chi-Square (4-bit)",
+        "statistic": 690.828125,
+        "p_value": 1.6744877034838182e-137,
+        "passed": false,
+        "alpha": 0.05,
+        "interpretation": "p-value (0.0000) <= 0.05: non-uniform 4-bit symbol distribution detected.",
+        "details": {
+          "num_words": 16384,
+          "alphabet_size": 16
+        }
+      }
+    ],
+    "passed_count": 2,
+    "total_tests": 5,
+    "audit_summary": "2/5 tests passed at alpha=0.05; failed: Pearson Chi-Square (0/1 Balance), NIST Block Frequency, Symbol Chi-Square (4-bit).",
+    "scientific_disclaimer": "A p-value > 0.05 indicates insufficient statistical evidence to reject the test's null hypothesis; it does NOT prove true physical randomness or cryptographic security. Deterministic classical PRNGs (such as Python's MT19937) routinely pass these statistical tests despite being predictable."
+  },
+  "interpretation": "Measured 65536 bits: 55.069% zeros / 44.931% ones (|diff from 50%| = 5.069%), Shannon H = 0.992573 bits/bit. Chi-Square = 673.5647 (p = 1.676e-148, FAIL (reject H0)); Wald-Wolfowitz Runs = 32564/32432.2 (Z = 1.0402, p = 0.2982, PASS (p > alpha)). Overall 2/5 checks had p > 0.05. Observed +5.069% excess zeros (theoretical +5.000% from 10% |1>->|0> readout decay)."
+}

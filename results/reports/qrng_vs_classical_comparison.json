@@ -1,0 +1,528 @@
+{
+  "generated_utc": "2026-12-15T06:58:22.232504+00:00",
+  "significance_level": 0.05,
+  "simulator_disclaimer": "Simulated quantum-circuit measurements executed on local Qiskit AerSimulator. Local simulation samples theoretical Born probabilities using classical PRNG algorithms and does NOT provide true physical quantum entropy. True physical quantum entropy requires real QPU hardware measurements (entropy_source_type='real_quantum_hardware_measurement').",
+  "statistical_audit_disclaimer": "A p-value > 0.05 indicates insufficient statistical evidence to reject the test's null hypothesis; it does NOT prove true physical randomness or cryptographic security. Deterministic classical PRNGs (such as Python's MT19937) routinely pass these statistical tests despite being predictable.",
+  "sources": [
+    {
+      "short_name": "Ideal Quantum Sim (1q, 2048 shots)",
+      "scientific_label": "Simulated Quantum-Circuit Measurements (Qiskit AerSimulator) \u2014 Not True Physical Quantum Entropy",
+      "report": {
+        "source_label": "Simulated Quantum-Circuit Measurements (Qiskit AerSimulator) \u2014 Not True Physical Quantum Entropy",
+        "num_bits": 2048,
+        "significance_level": 0.05,
+        "bit_distribution": {
+          "num_bits": 2048,
+          "zeros_count": 1028,
+          "ones_count": 1020,
+          "zeros_percentage": 50.1953125,
+          "ones_percentage": 49.8046875,
+          "zeros_pct_diff_from_50": 0.1953125,
+          "ones_pct_diff_from_50": -0.1953125,
+          "abs_pct_deviation_from_50": 0.1953125
+        },
+        "shannon_entropy_per_bit": 0.9999889930823526,
+        "min_entropy_per_bit": 0.9943754508061219,
+        "lag1_autocorrelation": 0.023922805517120907,
+        "chi_square_test": {
+          "name": "Pearson Chi-Square (0/1 Balance)",
+          "statistic": 0.03125,
+          "p_value": 0.8596837951986661,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.8597) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 2048,
+            "zeros_count": 1028,
+            "ones_count": 1020,
+            "expected_each": 1024.0,
+            "degrees_of_freedom": 1
+          }
+        },
+        "wald_wolfowitz_runs_test": {
+          "name": "Wald-Wolfowitz Runs Test",
+          "statistic": -1.104450474242257,
+          "p_value": 0.2693977759605217,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.2694) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 2048,
+            "zeros_count": 1028,
+            "ones_count": 1020,
+            "observed_runs": 1000,
+            "expected_runs": 1024.984375,
+            "variance": 511.73425298932125,
+            "std_dev": 22.62154400100314,
+            "z_statistic": -1.104450474242257
+          }
+        },
+        "tests": [
+          {
+            "name": "Pearson Chi-Square (0/1 Balance)",
+            "statistic": 0.03125,
+            "p_value": 0.8596837951986661,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.8597) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 2048,
+              "zeros_count": 1028,
+              "ones_count": 1020,
+              "expected_each": 1024.0,
+              "degrees_of_freedom": 1
+            }
+          },
+          {
+            "name": "Wald-Wolfowitz Runs Test",
+            "statistic": -1.104450474242257,
+            "p_value": 0.2693977759605217,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.2694) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 2048,
+              "zeros_count": 1028,
+              "ones_count": 1020,
+              "observed_runs": 1000,
+              "expected_runs": 1024.984375,
+              "variance": 511.73425298932125,
+              "std_dev": 22.62154400100314,
+              "z_statistic": -1.104450474242257
+            }
+          },
+          {
+            "name": "Autocorrelation (lag=1)",
+            "statistic": 0.023922805517120907,
+            "p_value": 0.2790933730039097,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.2791) > 0.05: insufficient evidence of lag-1 serial correlation.",
+            "details": {
+              "lag": 1,
+              "effective_pairs": 2047
+            }
+          },
+          {
+            "name": "NIST Block Frequency",
+            "statistic": 17.875,
+            "p_value": 0.33126737231848086,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.3313) > 0.05: insufficient evidence to reject local block uniformity.",
+            "details": {
+              "block_size": 128,
+              "num_blocks": 16
+            }
+          },
+          {
+            "name": "Symbol Chi-Square (4-bit)",
+            "statistic": 8.0625,
+            "p_value": 0.9212525400763103,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.9213) > 0.05: insufficient evidence to reject uniform 4-bit symbols.",
+            "details": {
+              "num_words": 512,
+              "alphabet_size": 16
+            }
+          }
+        ],
+        "passed_count": 5,
+        "total_tests": 5,
+        "audit_summary": "All 5 statistical tests had p-value > 0.05. Insufficient evidence to reject uniformity/independence null hypotheses (does not prove true randomness or cryptographic security).",
+        "scientific_disclaimer": "A p-value > 0.05 indicates insufficient statistical evidence to reject the test's null hypothesis; it does NOT prove true physical randomness or cryptographic security. Deterministic classical PRNGs (such as Python's MT19937) routinely pass these statistical tests despite being predictable."
+      }
+    },
+    {
+      "short_name": "Ideal Quantum Sim (8q, 2048 shots)",
+      "scientific_label": "Simulated Quantum-Circuit Measurements (Qiskit AerSimulator) \u2014 Not True Physical Quantum Entropy",
+      "report": {
+        "source_label": "Simulated Quantum-Circuit Measurements (Qiskit AerSimulator) \u2014 Not True Physical Quantum Entropy",
+        "num_bits": 16384,
+        "significance_level": 0.05,
+        "bit_distribution": {
+          "num_bits": 16384,
+          "zeros_count": 8153,
+          "ones_count": 8231,
+          "zeros_percentage": 49.761962890625,
+          "ones_percentage": 50.238037109375,
+          "zeros_pct_diff_from_50": -0.238037109375,
+          "ones_pct_diff_from_50": 0.238037109375,
+          "abs_pct_deviation_from_50": 0.238037109375
+        },
+        "shannon_entropy_per_bit": 0.999983650837494,
+        "min_entropy_per_bit": 0.9931479982512254,
+        "lag1_autocorrelation": 0.012613237208973805,
+        "chi_square_test": {
+          "name": "Pearson Chi-Square (0/1 Balance)",
+          "statistic": 0.371337890625,
+          "p_value": 0.5422759048215671,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.5423) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 16384,
+            "zeros_count": 8153,
+            "ones_count": 8231,
+            "expected_each": 8192.0,
+            "degrees_of_freedom": 1
+          }
+        },
+        "wald_wolfowitz_runs_test": {
+          "name": "Wald-Wolfowitz Runs Test",
+          "statistic": -1.6221851990784326,
+          "p_value": 0.10476369984505515,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.1048) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 16384,
+            "zeros_count": 8153,
+            "ones_count": 8231,
+            "observed_runs": 8089,
+            "expected_runs": 8192.814331054688,
+            "variance": 4095.5643178991577,
+            "std_dev": 63.99659614306965,
+            "z_statistic": -1.6221851990784326
+          }
+        },
+        "tests": [
+          {
+            "name": "Pearson Chi-Square (0/1 Balance)",
+            "statistic": 0.371337890625,
+            "p_value": 0.5422759048215671,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.5423) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 16384,
+              "zeros_count": 8153,
+              "ones_count": 8231,
+              "expected_each": 8192.0,
+              "degrees_of_freedom": 1
+            }
+          },
+          {
+            "name": "Wald-Wolfowitz Runs Test",
+            "statistic": -1.6221851990784326,
+            "p_value": 0.10476369984505515,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.1048) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 16384,
+              "zeros_count": 8153,
+              "ones_count": 8231,
+              "observed_runs": 8089,
+              "expected_runs": 8192.814331054688,
+              "variance": 4095.5643178991577,
+              "std_dev": 63.99659614306965,
+              "z_statistic": -1.6221851990784326
+            }
+          },
+          {
+            "name": "Autocorrelation (lag=1)",
+            "statistic": 0.012613237208973805,
+            "p_value": 0.10643091775541962,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.1064) > 0.05: insufficient evidence of lag-1 serial correlation.",
+            "details": {
+              "lag": 1,
+              "effective_pairs": 16383
+            }
+          },
+          {
+            "name": "NIST Block Frequency",
+            "statistic": 104.78125,
+            "p_value": 0.9341219499770098,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.9341) > 0.05: insufficient evidence to reject local block uniformity.",
+            "details": {
+              "block_size": 128,
+              "num_blocks": 128
+            }
+          },
+          {
+            "name": "Symbol Chi-Square (4-bit)",
+            "statistic": 12.9921875,
+            "p_value": 0.602901400958906,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.6029) > 0.05: insufficient evidence to reject uniform 4-bit symbols.",
+            "details": {
+              "num_words": 4096,
+              "alphabet_size": 16
+            }
+          }
+        ],
+        "passed_count": 5,
+        "total_tests": 5,
+        "audit_summary": "All 5 statistical tests had p-value > 0.05. Insufficient evidence to reject uniformity/independence null hypotheses (does not prove true randomness or cryptographic security).",
+        "scientific_disclaimer": "A p-value > 0.05 indicates insufficient statistical evidence to reject the test's null hypothesis; it does NOT prove true physical randomness or cryptographic security. Deterministic classical PRNGs (such as Python's MT19937) routinely pass these statistical tests despite being predictable."
+      }
+    },
+    {
+      "short_name": "Classical PRNG (random, 16384b)",
+      "scientific_label": "Classical PRNG Baseline (Python random / MT19937) \u2014 Deterministic Pseudo-Random, NOT Cryptographically Secure",
+      "report": {
+        "source_label": "Classical PRNG Baseline (Python random / MT19937) \u2014 Deterministic Pseudo-Random, NOT Cryptographically Secure",
+        "num_bits": 16384,
+        "significance_level": 0.05,
+        "bit_distribution": {
+          "num_bits": 16384,
+          "zeros_count": 8223,
+          "ones_count": 8161,
+          "zeros_percentage": 50.189208984375,
+          "ones_percentage": 49.810791015625,
+          "zeros_pct_diff_from_50": 0.189208984375,
+          "ones_pct_diff_from_50": -0.189208984375,
+          "abs_pct_deviation_from_50": 0.189208984375
+        },
+        "shannon_entropy_per_bit": 0.999989670267379,
+        "min_entropy_per_bit": 0.9945508864530687,
+        "lag1_autocorrelation": -0.0004415965368316478,
+        "chi_square_test": {
+          "name": "Pearson Chi-Square (0/1 Balance)",
+          "statistic": 0.234619140625,
+          "p_value": 0.6281197574862847,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.6281) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 16384,
+            "zeros_count": 8223,
+            "ones_count": 8161,
+            "expected_each": 8192.0,
+            "degrees_of_freedom": 1
+          }
+        },
+        "wald_wolfowitz_runs_test": {
+          "name": "Wald-Wolfowitz Runs Test",
+          "statistic": 0.04871014621660447,
+          "p_value": 0.9611502899640821,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.9612) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 16384,
+            "zeros_count": 8223,
+            "ones_count": 8161,
+            "observed_runs": 8196,
+            "expected_runs": 8192.882690429688,
+            "variance": 4095.632676009956,
+            "std_dev": 63.99713021698673,
+            "z_statistic": 0.04871014621660447
+          }
+        },
+        "tests": [
+          {
+            "name": "Pearson Chi-Square (0/1 Balance)",
+            "statistic": 0.234619140625,
+            "p_value": 0.6281197574862847,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.6281) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 16384,
+              "zeros_count": 8223,
+              "ones_count": 8161,
+              "expected_each": 8192.0,
+              "degrees_of_freedom": 1
+            }
+          },
+          {
+            "name": "Wald-Wolfowitz Runs Test",
+            "statistic": 0.04871014621660447,
+            "p_value": 0.9611502899640821,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.9612) > 0.05: insufficient statistical evidence to reject H0 of independent bit ordering (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 16384,
+              "zeros_count": 8223,
+              "ones_count": 8161,
+              "observed_runs": 8196,
+              "expected_runs": 8192.882690429688,
+              "variance": 4095.632676009956,
+              "std_dev": 63.99713021698673,
+              "z_statistic": 0.04871014621660447
+            }
+          },
+          {
+            "name": "Autocorrelation (lag=1)",
+            "statistic": -0.0004415965368316478,
+            "p_value": 0.9549254668519186,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.9549) > 0.05: insufficient evidence of lag-1 serial correlation.",
+            "details": {
+              "lag": 1,
+              "effective_pairs": 16383
+            }
+          },
+          {
+            "name": "NIST Block Frequency",
+            "statistic": 131.09375,
+            "p_value": 0.40771678145325013,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.4077) > 0.05: insufficient evidence to reject local block uniformity.",
+            "details": {
+              "block_size": 128,
+              "num_blocks": 128
+            }
+          },
+          {
+            "name": "Symbol Chi-Square (4-bit)",
+            "statistic": 6.8203125,
+            "p_value": 0.9624453563611991,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.9624) > 0.05: insufficient evidence to reject uniform 4-bit symbols.",
+            "details": {
+              "num_words": 4096,
+              "alphabet_size": 16
+            }
+          }
+        ],
+        "passed_count": 5,
+        "total_tests": 5,
+        "audit_summary": "All 5 statistical tests had p-value > 0.05. Insufficient evidence to reject uniformity/independence null hypotheses (does not prove true randomness or cryptographic security).",
+        "scientific_disclaimer": "A p-value > 0.05 indicates insufficient statistical evidence to reject the test's null hypothesis; it does NOT prove true physical randomness or cryptographic security. Deterministic classical PRNGs (such as Python's MT19937) routinely pass these statistical tests despite being predictable."
+      }
+    },
+    {
+      "short_name": "Alternating Control (2048b)",
+      "scientific_label": "Deterministic Alternating Control (010101..., non-random)",
+      "report": {
+        "source_label": "Deterministic Alternating Control (010101..., non-random)",
+        "num_bits": 2048,
+        "significance_level": 0.05,
+        "bit_distribution": {
+          "num_bits": 2048,
+          "zeros_count": 1024,
+          "ones_count": 1024,
+          "zeros_percentage": 50.0,
+          "ones_percentage": 50.0,
+          "zeros_pct_diff_from_50": 0.0,
+          "ones_pct_diff_from_50": 0.0,
+          "abs_pct_deviation_from_50": 0.0
+        },
+        "shannon_entropy_per_bit": 1.0,
+        "min_entropy_per_bit": 1.0,
+        "lag1_autocorrelation": -1.0,
+        "chi_square_test": {
+          "name": "Pearson Chi-Square (0/1 Balance)",
+          "statistic": 0.0,
+          "p_value": 1.0,
+          "passed": true,
+          "alpha": 0.05,
+          "interpretation": "p-value (1.0000) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+          "details": {
+            "n_bits": 2048,
+            "zeros_count": 1024,
+            "ones_count": 1024,
+            "expected_each": 1024.0,
+            "degrees_of_freedom": 1
+          }
+        },
+        "wald_wolfowitz_runs_test": {
+          "name": "Wald-Wolfowitz Runs Test",
+          "statistic": 45.22168701588321,
+          "p_value": 0.0,
+          "passed": false,
+          "alpha": 0.05,
+          "interpretation": "p-value (0.000e+00) <= 0.05: reject H0 of random ordering; excessive oscillation detected (observed runs=2048 vs expected=1025.00).",
+          "details": {
+            "n_bits": 2048,
+            "zeros_count": 1024,
+            "ones_count": 1024,
+            "observed_runs": 2048,
+            "expected_runs": 1025.0,
+            "variance": 511.74987787005375,
+            "std_dev": 22.621889352351932,
+            "z_statistic": 45.22168701588321
+          }
+        },
+        "tests": [
+          {
+            "name": "Pearson Chi-Square (0/1 Balance)",
+            "statistic": 0.0,
+            "p_value": 1.0,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (1.0000) > 0.05: insufficient statistical evidence to reject H0 of equal 0/1 frequencies (not proof of true randomness or security).",
+            "details": {
+              "n_bits": 2048,
+              "zeros_count": 1024,
+              "ones_count": 1024,
+              "expected_each": 1024.0,
+              "degrees_of_freedom": 1
+            }
+          },
+          {
+            "name": "Wald-Wolfowitz Runs Test",
+            "statistic": 45.22168701588321,
+            "p_value": 0.0,
+            "passed": false,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.000e+00) <= 0.05: reject H0 of random ordering; excessive oscillation detected (observed runs=2048 vs expected=1025.00).",
+            "details": {
+              "n_bits": 2048,
+              "zeros_count": 1024,
+              "ones_count": 1024,
+              "observed_runs": 2048,
+              "expected_runs": 1025.0,
+              "variance": 511.74987787005375,
+              "std_dev": 22.621889352351932,
+              "z_statistic": 45.22168701588321
+            }
+          },
+          {
+            "name": "Autocorrelation (lag=1)",
+            "statistic": -1.0,
+            "p_value": 0.0,
+            "passed": false,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.000e+00) <= 0.05: statistically significant lag-1 correlation detected.",
+            "details": {
+              "lag": 1,
+              "effective_pairs": 2047
+            }
+          },
+          {
+            "name": "NIST Block Frequency",
+            "statistic": 0.0,
+            "p_value": 1.0,
+            "passed": true,
+            "alpha": 0.05,
+            "interpretation": "p-value (1.0000) > 0.05: insufficient evidence to reject local block uniformity.",
+            "details": {
+              "block_size": 128,
+              "num_blocks": 16
+            }
+          },
+          {
+            "name": "Symbol Chi-Square (4-bit)",
+            "statistic": 7680.0,
+            "p_value": 0.0,
+            "passed": false,
+            "alpha": 0.05,
+            "interpretation": "p-value (0.0000) <= 0.05: non-uniform 4-bit symbol distribution detected.",
+            "details": {
+              "num_words": 512,
+              "alphabet_size": 16
+            }
+          }
+        ],
+        "passed_count": 2,
+        "total_tests": 5,
+        "audit_summary": "2/5 tests passed at alpha=0.05; failed: Wald-Wolfowitz Runs Test, Autocorrelation (lag=1), Symbol Chi-Square (4-bit).",
+        "scientific_disclaimer": "A p-value > 0.05 indicates insufficient statistical evidence to reject the test's null hypothesis; it does NOT prove true physical randomness or cryptographic security. Deterministic classical PRNGs (such as Python's MT19937) routinely pass these statistical tests despite being predictable."
+      }
+    }
+  ]
+}

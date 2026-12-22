@@ -1,0 +1,217 @@
+{
+  "generated_utc": "2026-12-15T07:02:30.113002+00:00",
+  "pipeline_stages": [
+    "1_quantum_generation",
+    "2_optional_debiasing",
+    "3_utility_formatting"
+  ],
+  "stage_1_quantum_generation": {
+    "backend": "aer_simulator",
+    "num_qubits": 8,
+    "shots": 256,
+    "raw_bits": 2048,
+    "is_simulated": true,
+    "entropy_source_type": "simulated_quantum_circuit_measurement",
+    "scientific_label": "Simulated Quantum-Circuit Measurements (Qiskit AerSimulator) \u2014 Not True Physical Quantum Entropy"
+  },
+  "stage_2_debiasing": {
+    "applied": true,
+    "method": "von_neumann",
+    "input_bits": 2048,
+    "pairs_examined": 1024,
+    "pairs_discarded": 530,
+    "output_bits": 494,
+    "extraction_efficiency": 0.2412109375
+  },
+  "stage_3_utility_outputs": {
+    "bounded_integers_1_to_6": [
+      {
+        "value": 6,
+        "minimum": 1,
+        "maximum": 6,
+        "bits_per_attempt": 3,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 3,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": 4,
+        "minimum": 1,
+        "maximum": 6,
+        "bits_per_attempt": 3,
+        "attempts": 3,
+        "rejected_candidates": 2,
+        "bits_consumed": 9,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": 1,
+        "minimum": 1,
+        "maximum": 6,
+        "bits_per_attempt": 3,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 3,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": 2,
+        "minimum": 1,
+        "maximum": 6,
+        "bits_per_attempt": 3,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 3,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": 5,
+        "minimum": 1,
+        "maximum": 6,
+        "bits_per_attempt": 3,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 3,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      }
+    ],
+    "bounded_integers_neg50_to_pos50": [
+      {
+        "value": 9,
+        "minimum": -50,
+        "maximum": 50,
+        "bits_per_attempt": 7,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 7,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": -43,
+        "minimum": -50,
+        "maximum": 50,
+        "bits_per_attempt": 7,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 7,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": -20,
+        "minimum": -50,
+        "maximum": 50,
+        "bits_per_attempt": 7,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 7,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": -25,
+        "minimum": -50,
+        "maximum": 50,
+        "bits_per_attempt": 7,
+        "attempts": 1,
+        "rejected_candidates": 0,
+        "bits_consumed": 7,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      },
+      {
+        "value": -7,
+        "minimum": -50,
+        "maximum": 50,
+        "bits_per_attempt": 7,
+        "attempts": 2,
+        "rejected_candidates": 1,
+        "bits_consumed": 14,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true
+      }
+    ],
+    "bounded_integer_equal_42_to_42": {
+      "value": 42,
+      "minimum": 42,
+      "maximum": 42,
+      "bits_per_attempt": 0,
+      "attempts": 1,
+      "rejected_candidates": 0,
+      "bits_consumed": 0,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true
+    },
+    "hex_tokens": [
+      {
+        "token": "b3fa6cb5",
+        "token_length": 8,
+        "bits_consumed": 32,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true,
+        "is_physically_quantum_secure": false,
+        "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+        "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+      },
+      {
+        "token": "f5497fb574b80cfb",
+        "token_length": 16,
+        "bits_consumed": 64,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true,
+        "is_physically_quantum_secure": false,
+        "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+        "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+      },
+      {
+        "token": "4289881cce64646b4760b88a15317aab",
+        "token_length": 32,
+        "bits_consumed": 128,
+        "source_kind": "simulator",
+        "is_simulated": true,
+        "was_debiased": true,
+        "is_physically_quantum_secure": false,
+        "provenance_label": "Simulated Quantum-Circuit Token (Qiskit AerSimulator \u2014 NOT Physically Quantum-Secure)",
+        "security_notice": "Source bits came from a local quantum simulator, NOT a physical QPU. This token is NOT physically quantum-secure and must not be used as hardware cryptographic key material."
+      }
+    ],
+    "consumer_status": {
+      "total_bits": 494,
+      "bits_consumed": 287,
+      "remaining_bits": 207,
+      "total_rejected_candidates": 3,
+      "total_rejected_bits": 13,
+      "source_kind": "simulator",
+      "is_simulated": true,
+      "was_debiased": true,
+      "source_label": "Simulated Quantum-Circuit Measurements (Qiskit AerSimulator) \u2014 Not True Physical Quantum Entropy"
+    },
+    "shortage_reporting_check": {
+      "raised": true,
+      "error_type": "InsufficientBitsError",
+      "message": "Insufficient bitstream entropy for 61-char hexadecimal token: required 244 bit(s), but only 207 bit(s) remain out of 494 total (no classical fallback performed).",
+      "bits_required": 244,
+      "bits_remaining": 207
+    }
+  }
+}

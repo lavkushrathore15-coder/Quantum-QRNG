@@ -1,0 +1,10 @@
+token_index,token_length,bits_consumed,token,source_kind,is_simulated,is_physically_quantum_secure
+0,8,32,9823f37c,simulator,True,False
+1,8,32,fc57b57f,simulator,True,False
+2,8,32,c9d0d7be,simulator,True,False
+3,16,64,59d91d275c03582b,simulator,True,False
+4,16,64,7b7bd44f8689afdf,simulator,True,False
+5,16,64,72dcacbd8d21d67d,simulator,True,False
+6,32,128,9b2689396b9eff542e484d7f169f52a1,simulator,True,False
+7,32,128,0b4f4e2c1b85e2ddc64d3a6da6b16922,simulator,True,False
+8,32,128,7285d8322ddb39c6a20ed159aad15375,simulator,True,False
